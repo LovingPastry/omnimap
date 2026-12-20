@@ -8,13 +8,13 @@
 
 1. 修改正文原稿 `docs/ur5_nbv_kinematics_report.md`。
 2. 修改本目录 `dashboard.html` 调整布局和交互。
-3. 在安装了项目 ARIS 技能的工作区运行：
+3. 在仓库根目录用 Python 3 运行以下命令。
 
 ```bash
 python3 docs/assets/ur5_nbv/build_report.py
 ```
 
-构建脚本使用项目 `render-html` 技能的 Markdown 渲染器和自定义 dashboard 模板，将本目录图片以 data URI 嵌入输出。不要直接编辑生成的报告 HTML。HTML 保留正文原稿 SHA256、模板 SHA256 和生成时间；字体使用系统字体，不依赖 CDN。
+构建脚本只使用 Python 标准库。原稿首行用 `# ` 写标题，其余正文用 HTML 编写。脚本把正文填入模板，将本目录图片以 data URI 嵌入输出，并记录原稿和模板的 SHA256 及生成时间。页面使用系统字体，不依赖 CDN。请勿直接编辑生成的 HTML。
 
 ## 交互与边界
 

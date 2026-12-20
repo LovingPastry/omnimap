@@ -109,7 +109,7 @@ This is a mandatory step per `AGENTS.md`.
 ## Additional Documentation
 
 - `README.md`: Installation instructions, dataset preparation, citation
-- `AGENTS.md`: Agent-specific rules, ROS focus, ARIS Codex integration
+- `AGENTS.md`: Agent-specific rules and ROS focus
 - `velocity_cmd_algorithm.md`: Mathematical formulation of velocity control from Fisher field
 - `archives/README.md`: Explanation of archived files
 
